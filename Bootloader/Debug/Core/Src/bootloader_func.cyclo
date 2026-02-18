@@ -1,0 +1,6 @@
+../Core/Src/bootloader_func.c:19:6:Start_TIM6	1
+../Core/Src/bootloader_func.c:31:6:Jump_To_App	1
+../Core/Src/bootloader_func.c:43:6:Initialize_Boot	1
+../Core/Src/bootloader_func.c:59:6:User_Button_Interrupt_Handler	2
+../Core/Src/bootloader_func.c:80:6:Timer_Update_Interrupt_Handler	4
+../Core/Src/bootloader_func.c:106:6:Post_Application_Upload	4

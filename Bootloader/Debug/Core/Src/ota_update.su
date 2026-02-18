@@ -1,0 +1,5 @@
+../Core/Src/ota_update.c:59:9:Ota_Download_And_Flash	16	static
+../Core/Src/ota_update.c:107:16:Process_Data	48	static
+../Core/Src/ota_update.c:204:17:Receive_Chunk	24	static
+../Core/Src/ota_update.c:277:13:Send_Resp	32	static
+../Core/Src/ota_update.c:308:26:Write_Data_To_Flash	56	static
