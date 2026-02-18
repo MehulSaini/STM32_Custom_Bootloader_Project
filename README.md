@@ -89,10 +89,8 @@ To update Firmware through bootloader
 ```bash
 python sender.py --port COM*Your_COMPort* --baud *Your_Baud_Rate* --bin *Your_Bin_Name*.bin
 
-```bash
 
 
-```bash
 python sender.py --port COM6 --baud 115200 --bin Application1.bin
                  END OF README
 ```
